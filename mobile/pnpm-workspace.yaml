@@ -3,3 +3,8 @@ packages:
   - direction
   - pointage
   - parents
+
+# Sécurité : @capacitor/cli (même en 9.x) demande tar 7, touché par des failles corrigées en 8.0.2. tar 8 garde la même
+# API pour ce que fait le CLI (extraction des modèles) ; vérifié avec « cap sync » et « cap --version ».
+overrides:
+  tar: ^8.1.3
