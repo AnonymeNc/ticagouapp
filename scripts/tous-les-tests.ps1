@@ -48,9 +48,10 @@ if ($LASTEXITCODE -ne 0 -and -not $Rapide) {
 }
 
 if (-not $Rapide) {
-    Invoke-Suite 'Serveur' 'server' @('mvnw.cmd -q -B verify')
-    Invoke-Suite 'Portail parents (serveur)' 'parents-portal\server' @('mvnw.cmd -q -B verify')
-    Invoke-Suite 'Console de l''éditeur (serveur)' 'console\server' @('mvnw.cmd -q -B verify')
+    # « .\ » : Windows ne cherche pas toujours dans le dossier courant (NoDefaultCurrentDirectoryInExePath).
+    Invoke-Suite 'Serveur' 'server' @('.\mvnw.cmd -q -B verify')
+    Invoke-Suite 'Portail parents (serveur)' 'parents-portal\server' @('.\mvnw.cmd -q -B verify')
+    Invoke-Suite 'Console de l''éditeur (serveur)' 'console\server' @('.\mvnw.cmd -q -B verify')
 }
 Invoke-Suite 'Bureau et tablette (web)' 'web' @('pnpm install --frozen-lockfile --silent', 'pnpm test', 'pnpm typecheck')
 Invoke-Suite 'Application des parents' 'parents-portal\web' @('pnpm install --frozen-lockfile --silent', 'pnpm test', 'pnpm typecheck')

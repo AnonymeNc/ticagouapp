@@ -32,6 +32,7 @@ facturation XPF avec aides, personnel, portail parents, sauvegardes. Une seule f
 |---|---|
 | Essayer Ti'Cagou sur son PC, lancer les tests | [docs/TESTER-EN-LOCAL.md](docs/TESTER-EN-LOCAL.md) |
 | Installer le serveur, créer une crèche, mettre à jour, restaurer | [docs/EXPLOITATION.md](docs/EXPLOITATION.md) |
+| Tout essayer sur un serveur loué quelques jours | [docs/SERVEUR-D-ESSAI.md](docs/SERVEUR-D-ESSAI.md) |
 | Gérer ses crèches au quotidien | [docs/CONSOLE.md](docs/CONSOLE.md) |
 | Publier les applications dans les stores | [docs/PUBLIER-LES-APPLICATIONS.md](docs/PUBLIER-LES-APPLICATIONS.md) |
 | Ce qu'il reste à faire avant de vendre | [docs/RESTE-A-FAIRE.md](docs/RESTE-A-FAIRE.md) |
