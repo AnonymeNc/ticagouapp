@@ -6,7 +6,7 @@ dans l'ordre ; chaque étape dit **ce que vous faites** et **ce qui est déjà f
 
 | | Qui | Durée |
 |---|---|---|
-| A. Préalables (société, D-U-N-S, site) | vous | 1 à 3 semaines (D-U-N-S) |
+| A. Préalables (société, D-U-N-S, site) | vous | 1 à 4 semaines (D-U-N-S) |
 | B. Compte Google Play | vous (paiement, identité) | 1 h + vérification Google (quelques jours) |
 | C. Compte Apple | vous (paiement, identité) | 1 h + vérification Apple (quelques jours) |
 | D. Firebase (notifications Android) | vous, 15 min | — |
@@ -23,9 +23,19 @@ accepter les contrats des stores. Tout le reste est scripté ou décrit ici au c
 
 1. **La société éditrice** existe (RIDET) : les comptes sont ouverts à son nom, pas au vôtre.
 2. **Numéro D-U-N-S** de la société : gratuit. Apple le vérifie et Google le demande pour un compte d'organisation.
-   - Cherchez d'abord si la société en a déjà un : https://developer.apple.com/enroll/duns-lookup/
-   - Sinon, faites la demande depuis la même page (formulaire de Dun & Bradstreet). Comptez 1 à 3 semaines ; gardez
-     l'e-mail de confirmation.
+   **Le RIDET ne le remplace pas** : c'est un numéro de Dun & Bradstreet, valable dans le monde entier, et une
+   entreprise calédonienne n'en reçoit pas d'office (contrairement aux sociétés du RCS de métropole). Le RIDET sert de
+   justificatif pour l'obtenir.
+   - Cherchez d'abord si la société en a déjà un : https://developer.apple.com/enroll/duns-lookup/ (pays : Nouvelle-
+     Calédonie, raison sociale exacte de l'avis de situation RIDET).
+   - Sinon, faites la demande depuis la même page (formulaire de Dun & Bradstreet), avec l'avis de situation RIDET et
+     l'extrait du registre du commerce. Comptez 1 à 4 semaines ; gardez l'e-mail de confirmation. La raison sociale doit
+     être écrite **exactement** comme dans la fiche D&B, sinon Apple refuse (« unable to verify your D-U-N-S Number »).
+   - Google : si Dun & Bradstreet ne peut pas vous en attribuer un, son support propose une autre vérification de
+     l'organisation (demande à faire depuis la Play Console).
+   - Une **entreprise individuelle** (pas de société) ne peut pas ouvrir de compte « Organisation » chez Apple : ce sera
+     un compte individuel, au nom de la personne, affiché comme vendeur dans l'App Store. Chez Google, un compte
+     personnel récent doit d'abord faire tester chaque application par 12 testeurs pendant 14 jours.
 3. **Une adresse e-mail de l'éditeur** (par exemple `applications@ticagou.nc`) et **un téléphone** joignable : Apple
    appelle parfois pour vérifier.
 4. **Un site web** à votre nom de domaine avec :

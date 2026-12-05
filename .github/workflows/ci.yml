@@ -13,6 +13,10 @@ on:
         description: "Compiler aussi les applications mobiles (Android et iOS : minutes coûteuses, macOS compte 10 fois)"
         type: boolean
         default: true
+      portail:
+        description: "Adresse du portail parents pour l'application Parents (serveur d'essai : https://parents.<IP>.sslip.io) ; vide = https://parents.ticagou.nc"
+        type: string
+        default: ""
 
 concurrency:
   group: tests-${{ github.ref }}
@@ -157,6 +161,8 @@ jobs:
           java-version: '21'
           cache: gradle
       - name: Fronts et coques
+        env:
+          VITE_PORTAIL_URL: ${{ inputs.portail }}
         run: |
           pnpm --dir web install --frozen-lockfile
           pnpm --dir parents-portal/web install --frozen-lockfile
@@ -188,6 +194,8 @@ jobs:
         with:
           node-version: '22'
       - name: Fronts et coques
+        env:
+          VITE_PORTAIL_URL: ${{ inputs.portail }}
         run: |
           pnpm --dir web install --frozen-lockfile
           pnpm --dir parents-portal/web install --frozen-lockfile

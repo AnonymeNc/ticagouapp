@@ -1,6 +1,6 @@
 # Ce qu'il reste à faire
 
-Mis à jour le 15/11/2026. Le logiciel, les trois applications et la CI sont prêts ; ce qui suit attend surtout des
+Mis à jour le 06/12/2026. Le logiciel, les trois applications et la CI sont prêts ; ce qui suit attend surtout des
 comptes, des paiements ou des décisions de l'éditeur. Liste commerciale complète :
 [checklist-commercialisation.md](commercial/checklist-commercialisation.md).
 
@@ -32,7 +32,7 @@ comptes, des paiements ou des décisions de l'éditeur. Liste commerciale compl�
 
 | Quoi | Guide |
 |---|---|
-| Numéro D-U-N-S de la société, puis comptes **Google Play** (25 $) et **Apple** (99 $/an) | [PUBLIER-LES-APPLICATIONS.md](PUBLIER-LES-APPLICATIONS.md) A à C |
+| Numéro D-U-N-S de la société (à demander : le RIDET ne suffit pas), puis comptes **Google Play** (25 $) et **Apple** (99 $/an) | [PUBLIER-LES-APPLICATIONS.md](PUBLIER-LES-APPLICATIONS.md) A à C |
 | Projet **Firebase**, clés APNs et FCM sur le serveur | même guide, D et E |
 | Première version : test interne, TestFlight, essais sur de vrais appareils, soumission | même guide, F |
 | Politique de confidentialité publiée sur le site | [politique-confidentialite.md](commercial/stores/politique-confidentialite.md) |
@@ -64,8 +64,6 @@ comptes, des paiements ou des décisions de l'éditeur. Liste commerciale compl�
   par an pour 5 crèches).
 - Ne plus journaliser en erreur la fermeture d'un flux temps réel par le navigateur (`StaffingBroadcaster.send`).
 - Révocation de ses propres sessions par le parent ([securite-applications-mobiles.md](securite-applications-mobiles.md) § 7).
-- `outils/publicite` : dépendances de Puppeteer signalées par Dependabot (`extract-zip`, `basic-ftp`), outil interne
-  non livré.
 
 **À vérifier sur de vrais appareils** : Face ID et empreinte, coffre du téléphone, mode kiosque, notifications, scan des
 QR, taille des boutons du kiosque en portrait 768 px, contraste en plein soleil.

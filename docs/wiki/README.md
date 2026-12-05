@@ -1,7 +1,7 @@
 # Wiki Ti'Cagou
 
 - [Exploiter Ti'Cagou](../EXPLOITATION.md) : serveur, création d'une crèche, abonnement, mises à jour, restauration.
-- [Tester depuis votre ordinateur](../TESTER-EN-LOCAL.md).
+- [Tester depuis votre ordinateur](../TESTER-EN-LOCAL.md), ou [sur un serveur d'essai](../SERVEUR-D-ESSAI.md) loué quelques jours.
 - [Ce qu'il reste à faire avant de vendre](../RESTE-A-FAIRE.md).
 
 ## Mettre en route une crèche
